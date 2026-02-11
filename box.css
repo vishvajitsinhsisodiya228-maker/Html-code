@@ -1,0 +1,60 @@
+
+/*Universal selector*/
+*{
+   /* margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;*/
+}
+.box{
+    height: 400px;
+    width: 300px;
+    background-color: aqua;
+    border-width: 2px;
+    border-color: chartreuse;
+    border: 10px;
+    padding: 10px;
+    border-style: solid;
+    margin: 20px;
+    float: left;
+
+    /*padding: 10px; */
+    /*  TB     LR*/
+
+    /*padding 10px 20px*/
+    /* TB  LR*/
+
+    /*padding; 10px,4px,2px,6px*/
+    /* T     R      B    L*/
+
+    /* padding; 10px,4px,2px*/
+    /* T    LR     B*/
+
+
+}
+.c{
+    height: 400px;
+    width: 300px;
+    background-color: aqua;
+    border-width: 2px;
+    
+    border-color: chartreuse;
+    border:10px;
+    border-style:solid;
+    margin:20px;
+    padding:10px;
+    float: left;
+
+    /*padding: 10px; */
+    /*  TB     LR*/
+
+    /*padding 10px 20px*/
+    /* TB  LR*/
+
+    /*padding; 10px,4px,2px,6px*/
+    /* T     R      B    L*/
+
+    /* padding; 10px,4px,2px*/
+    /* T    LR     B*/
+
+
+}

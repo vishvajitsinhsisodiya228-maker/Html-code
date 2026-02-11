@@ -1,0 +1,32 @@
+.box{
+    height: 250px;
+    width: 250px;
+    padding: 10px;
+    background-image: url(booking.png);
+    background-clip: border-box;
+   /*background-clip: content-box;*/
+ /* background-clip: padding-box;*/
+
+
+    /* --Types of Border*--/
+    border: 30px dotted black;
+    /*border: 30px solid black;
+    border: 30px dashed black;
+    border: 30px double black;*/
+
+   /* background-attachment: scroll;*/
+    background-attachment: fixed;
+
+    /*--background possition-- */
+    background-position: center;
+   /* background-position: 10PX 60PX;*/
+
+   /*background-size: contain;
+   background-size: conver;*/
+
+   
+
+
+ 
+ 
+}
